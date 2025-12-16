@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/portofolio-epenetus/static/css/main.9e56bb55.css",
+    "main.js": "/portofolio-epenetus/static/js/main.94580689.js",
+    "index.html": "/portofolio-epenetus/index.html",
+    "main.9e56bb55.css.map": "/portofolio-epenetus/static/css/main.9e56bb55.css.map",
+    "main.94580689.js.map": "/portofolio-epenetus/static/js/main.94580689.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9e56bb55.css",
+    "static/js/main.94580689.js"
+  ]
+}
